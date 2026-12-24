@@ -1,0 +1,19 @@
+# captcha-gated-legal-intake-go
+
+> A single-binary Go signup gate with server-side captcha and risk checks.
+
+## What this repository proves
+
+User outcome: A runnable Go boundary that admits legal signups only after server-side captcha and risk checks.
+Use case: legal signup gate
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `captcha.verify`
+
+Infrai capabilities used: captcha.verify, auth.user.create
+Runnable entry points: `main.go`
+Verification sources: `intake_service_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
